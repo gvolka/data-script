@@ -1,0 +1,79 @@
+Data Script Summary
+
+-Fetch/Non Fetch
+	-Family Category
+		-Parameter name [Parameter type] (-data source)
+			-notes
+
+-----------------------------------------
+
+Fetched:
+
+Rooms:
+
+	SRS_Width [Instance] (from Bounding Box [Instance])
+
+	SRS_Length [Instance] (from Bounding Box [Instance])
+
+	SRS_Height [Instance] (from Bounding Box [Instance])
+
+	SRS_ARC_Level [Instance] (from Level [Instance])
+
+	SRS_ARC_Room_Ceiling Finish [Instance] (from Ceiling bottom material finish [Type])
+	SRS_ARC_Room_Floor Finish [Instance] (from Floor top material finish [Type])
+		*param name has a space in it
+		many room are not bounded by a floor or ceiling for some reason
+		many floors and ceilings don't have finishes in material 
+		Many ceiling material has finish1 in the structural (middle) layer
+
+	SRS_ARC_ROOM_CEILING_TYPE [Instance] (from family type name [Type])
+
+	SRS_ARC_ROOM_CEILING_DESCRIPTION [Instance] (from ceiling Dscription [Type])
+
+	SRS_ARC_ROOM_FLOOR_TYPE [Instance] (from family type name [Type])
+
+	SRS_ARC_ROOM_FLOOR_DESCRIPTION [Instance] (from floor Dscription [Type])
+
+
+Doors, Windows:
+
+	SRS_ARC_Opening_Type [Type] (from family type name [Type])
+
+	SRS_Width [Type] (from Rough Width [Type])
+	SRS_Height [Type] (from Rough Height [Type])
+		*if Rough Width null, left empty
+
+
+Floors, Walls, Ceilings:
+
+	SRS_ARC_Type [Type] (from family type name [Type])
+
+	SRS_ARC_Description [Instance] (from Dscription [Instance])
+
+	SRS_ARC_Partition_Finish [Instance] (from material finishes [Type])
+		no curtain wall
+		no stacked wall
+		no escalator elements in ceiling
+		black is "N/A"
+
+
+Furniture, Speciality Equipment, Signage:
+
+	SRS_ARC_Description [Instance] (from Dscription [Instance])
+
+
+-----------------------------------------
+
+Non Fetch (Needs Manual):
+
+Rooms:
+
+	SRS_ARC_Room_Wall Finish
+		*impossible to tell which wall side is facing the room
+
+
+Doors, Windows, Floors, Walls, Ceilings, Furniture, Speciality Equipment, Signage:
+
+	SRS_Width (from Bounding Box)
+	SRS_Height (from Bounding Box)
+		*build in in the family already?
