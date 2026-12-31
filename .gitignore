@@ -1,0 +1,32 @@
+# Rhino backups, autosaves and file locks
+*.3dmbak
+*.3dm.bak
+*.3dm.rhl
+*.rhl
+*_autosave.3dm
+*.3dm.autosave
+
+# Grasshopper backups and recovery files
+*.ghbak
+*.ghxbak
+*.gh.bak
+*.ghx.bak
+*.gh.autosave
+*.ghx.autosave
+*_autosave.gh
+*_autosave.ghx
+
+# Editor settings and temporary files
+.vscode/
+.idea/
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+
+# OS metadata
+.DS_Store
+._*
+Thumbs.db
+[Dd]esktop.ini
